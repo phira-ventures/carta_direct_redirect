@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://carta.com/:path*",
+      "permanent": true
+    }
+  ]
+}
